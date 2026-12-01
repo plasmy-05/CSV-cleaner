@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model CleaningJob {
+  id              String        @id @default(cuid())
+  originalFilename String
+  originalContent String
+  cleanedContent  String
+  changeReport    String        // JSON stringified
+  summary         String        // JSON stringified
+  status          String        @default("PENDING")
+  locale          String        @default("en-IN")
+  dateFormat      String        @default("YYYY_MM_DD")
+  phoneFormat     String        @default("PLUS_91_SPACED")
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  userResolutions UserResolution[]
+}
+
+model UserResolution {
+  id            String        @id @default(cuid())
+  jobId         String
+  job           CleaningJob   @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  type          String
+  originalValue String
+  resolvedValue String
+  rowIndex      Int
+  columnName    String
+  createdAt     DateTime      @default(now())
+}

@@ -1,0 +1,21 @@
+id,name,email,phone,date_of_birth,address,city,created_at
+1,"John Doe",john@example.com,+91 98765 43210,03/04/2026,"123 Main St",New York,2024-01-15
+2,"Jane Smith",jane@example.com,9876543210,04-03-2026,"456 Oak Ave",Los Angeles,2024-01-16
+3,"  Robert Johnson  ",robert@example.com,09876543210,2026-03-04,"789 Pine Rd",Chicago,2024-01-17
+4,"Mary Jane",mary@example.com,+91-98765-43210,Mar 4, 2026,"321 Elm St",Houston,2024-01-18
+5,"David Wilson",david@example.com,919876543210,04/03/2026,"654 Maple Dr",Phoenix,2024-01-19
+6,"",,,,,,,
+7,"Lisa Anderson",lisa@example.com,(987) 654-3210,2026/03/04,"987 Cedar Ln",Philadelphia,2024-01-20
+8,"James Brown",james@example.com,98765 43210,04.03.2026,"147 Birch Blvd",San Antonio,2024-01-21
+9,"Jennifer Davis",jennifer@example.com,+91 9876543210,4 March 2026,"258 Spruce Way",San Diego,2024-01-22
+10,"Michael Miller",michael@example.com,987654321,03-04-2026,"369 Fir Ct",Dallas,2024-01-23
+11,"John Doe",john@example.com,+91 98765 43210,03/04/2026,"123 Main St",New York,2024-01-15
+12,"Sarah Wilson",sarah@example.com,0987654321,03/04/2026,"741 Willow Pl",San Jose,2024-01-24
+13,"William Taylor",william@example.com,+919876543210,2026-04-03,"852 Ash Cir",Austin,2024-01-25
+14,"",,,,,,,
+15,"Elizabeth Thomas",elizabeth@example.com,9876543210,03/04/2026,"963 Poplar Ave",Jacksonville,2024-01-26
+16,"John  Doe",john.doe@example.com,+91 98765 43210,03/04/2026,"123 Main St",New York,2024-01-15
+17,"Jon Doe",jon@example.com,9876543210,04/03/2026,"123 Main St",New York,2024-01-27
+18,"Jhon Doe",jhon@example.com,+91-98765-43210,2026-03-04,"123 Main St",New York,2024-01-28
+19,"Robert  Johnson",robert.j@example.com,09876543210,03/04/2026,"789 Pine Rd",Chicago,2024-01-29
+20,"Mary  Jane",mary.j@example.com,9876543210,04-03-2026,"321 Elm St",Houston,2024-01-30
